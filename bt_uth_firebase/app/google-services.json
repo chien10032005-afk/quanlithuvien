@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "7882687681",
+    "project_id": "fir-ltdidong-phuc",
+    "storage_bucket": "fir-ltdidong-phuc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:7882687681:android:1cb51b09d0c3967b288040",
+        "android_client_info": {
+          "package_name": "com.example.bt_uth_firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "7882687681-jfh9a91h7qgqrlko8iqbtke9via6aa1d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.bt_uth_firebase",
+            "certificate_hash": "3f2b9cdfce949788d294e095bcf43cb53c40504f"
+          }
+        },
+        {
+          "client_id": "7882687681-k4sqib6lmp86mq37auvmq3lmu2muo5fs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpv40g4wNebBdWyC-7Cbahrpe5wxoh9E4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "7882687681-k4sqib6lmp86mq37auvmq3lmu2muo5fs.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
